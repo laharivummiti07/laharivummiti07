@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hey there! I'm Lahari 👩‍💻
 
 ### Turning curiosity into code, and learning into innovation.
